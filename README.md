@@ -44,17 +44,35 @@ This project is built as a **learning + real-world clone** to understand how bac
 ---
 
 ## 🗂 Project Structure
+
 Gymify/
-│
-├── src/
-│ ├── main/
-│ │ ├── admin/
-│ │ ├── user/
-│ │ ├── database/
-│ │ └── utils/
-│
-├── db/
-│ └── gymify.sql
-│
-├── README.md
-└── .gitignore
+--│
+--├── src/
+--│ ├── main/
+--│ │ ├── admin/
+--│ │ ├── user/
+--│ │ ├── database/
+--│ │ └── utils/
+--│
+--├── db/
+--│ └── gymify.sql
+--│
+--├── README.md
+--└── .gitignore
+
+---
+
+## 🛢 Database Setup
+
+1. Create a MySQL database:
+   ```sql
+   CREATE DATABASE gymify;
+Import the SQL file from /db/gymify.sql
+
+Update database credentials in your JDBC connection file:
+
+java
+Copy code
+String url = "jdbc:mysql://localhost:3306/gymify";
+String user = "root";
+String password = "your_password";
