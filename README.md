@@ -44,4 +44,17 @@ This project is built as a **learning + real-world clone** to understand how bac
 ---
 
 ## 🗂 Project Structure
-
+Gymify/
+│
+├── src/
+│ ├── main/
+│ │ ├── admin/
+│ │ ├── user/
+│ │ ├── database/
+│ │ └── utils/
+│
+├── db/
+│ └── gymify.sql
+│
+├── README.md
+└── .gitignore
