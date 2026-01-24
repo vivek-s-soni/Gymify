@@ -1,15 +1,14 @@
-# 🏋️ Gymify – Fitness Management System
+🏋️ Gymify – Fitness Management System
 
-Gymify is a **Java-based fitness management system** designed to manage gym users, admins, workouts, diet plans, and fitness tracking.  
-The project focuses on **clean architecture**, **Data Structures**, and **DBMS integration** using **JDBC**.
+Gymify is a Java-based fitness management system designed to manage gym users, admins, workouts, diet plans, and fitness tracking.
+The project focuses on clean architecture, Data Structures, and DBMS integration using JDBC.
 
-This project is built as a **learning + real-world clone** to understand how backend systems work in fitness applications.
+This project is built as a learning + real-world clone to understand how backend systems work in fitness applications.
 
----
 
-## 🚀 Features
+FEATURES
 
-### 👤 User Module
+User Module
 - User signup & login
 - BMI calculation
 - View workout plans
@@ -17,62 +16,67 @@ This project is built as a **learning + real-world clone** to understand how bac
 - Track daily fitness activities
 - Membership management
 
-### 🛠 Admin Module
+Admin Module
 - Admin login
 - Add / manage users
 - Create and manage workout plans
 - Create and manage diet plans
 - Monitor user progress
 
-### 🧠 Core Concepts Used
+Core Concepts Used
 - Object-Oriented Programming (OOP)
-- Data Structures (`HashSet`, Queues, Arrays)
+- Data Structures (HashSet, Queue, Arrays)
 - JDBC for database connectivity
 - MySQL database integration
 
----
 
-## 🧰 Tech Stack
+TECH STACK
+- Language: Java
+- Database: MySQL
+- Connectivity: JDBC
+- Data Structures: HashSet, Queue (Array-based)
+- IDE: VS Code / IntelliJ
+- Version Control: Git & GitHub
 
-- **Language:** Java  
-- **Database:** MySQL  
-- **Connectivity:** JDBC  
-- **Data Structures:** HashSet, Queue (Array-based)  
-- **IDE:** VS Code / IntelliJ  
-- **Version Control:** Git & GitHub  
 
----
-
-## 🗂 Project Structure
+PROJECT STRUCTURE
 
 Gymify/
---│
---├── src/
---│ ├── main/
---│ │ ├── admin/
---│ │ ├── user/
---│ │ ├── database/
---│ │ └── utils/
---│
---├── db/
---│ └── gymify.sql
---│
---├── README.md
---└── .gitignore
 
----
+├── src/
 
-## 🛢 Database Setup
+│   └── main/
 
-1. Create a MySQL database:
-   ```sql
-   CREATE DATABASE gymify;
-Import the SQL file from /db/gymify.sql
+│       ├── admin/
 
-Update database credentials in your JDBC connection file:
+│       ├── user/
 
-java
-Copy code
+│       ├── database/
+
+│       └── utils/
+
+├── db/
+
+│   └── gymify.sql
+
+├── README.txt
+
+└── .gitignore
+
+
+DATABASE SETUP
+
+1. Create database:
+CREATE DATABASE gymify;
+
+2. Import SQL file from /db/gymify.sql
+
+3. Update JDBC credentials:
 String url = "jdbc:mysql://localhost:3306/gymify";
 String user = "root";
-String password = "your_password";
+String password = "";
+
+
+AUTHOR
+Vivek Soni
+Aspiring Software Developer | Java | DBMS | DSA
